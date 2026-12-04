@@ -7,7 +7,7 @@ public class TemperatureConverterTest {
 
     @Test
     void convertsFreezingPointToFahrenheit() {
-        assertEquals(33.0,
+        assertEquals(32.0,
                 TemperatureConverter.convertCelsiusToFahrenheit(0),
                 TOLERANCE);
     }
